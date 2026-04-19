@@ -1,0 +1,252 @@
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    background: url("../img/background.png") no-repeat center center;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(40, 1, 1, 0.8);
+    z-index: 0;
+}
+
+/* ===== LOGIN BOX ===== */
+.login-box {
+    position: relative;
+    z-index: 1;
+    width: 90%;
+    max-width: 520px;
+    padding: 45px;
+    text-align: center;
+    
+    background: rgba(114, 4, 4, 0.65);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+}
+
+.login-title {
+    color: white;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.login-desc {
+    color: #ddd;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* ===== FORM CONTROL ===== */
+.form-control {
+    background-color: #D9D9D9;
+    border: 2px solid transparent;
+    padding: 12px 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    background-color: #ffffff;
+    border-color: #ff4d4d;
+    box-shadow: 0 0 8px rgba(255,77,77,0.5);
+}
+
+/* ===== PASSWORD WRAPPER ===== */
+.password-wrapper {
+    position: relative;
+    display: block;
+}
+
+.password-wrapper .invalid-feedback {
+    position: static;
+}
+
+.password-wrapper .form-control {
+    padding-right: 45px; /* Ruang untuk icon toggle */
+    width: 100%;
+}
+
+.toggle-password {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #6c757d;
+    font-size: 1.2rem;
+    transition: color 0.2s;
+    z-index: 10;
+    margin: 0;
+    padding: 0;
+    line-height: 1;
+}
+
+.toggle-password:hover {
+    color: #ff4d4d;
+}
+
+.toggle-password i {
+    display: flex;
+    line-height: 1;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ===== BUTTON ===== */
+.btn-login {
+    background-color: #D9D9D9;
+    border: none;
+    width: 150px;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-login:hover:not(:disabled) {
+    background-color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.btn-login:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* ===== CHECKBOX ===== */
+.form-check-input {
+    background-color: #D9D9D9;
+    border-color: #D9D9D9;
+    cursor: pointer;
+}
+
+.form-check-input:hover {
+    border-color: #ff4d4d;
+}
+
+.form-check-input:checked {
+    background-color: #ff4d4d;
+    border-color: #ff4d4d;
+}
+
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.25rem rgba(255, 77, 77, 0.25);
+    border-color: #ff4d4d;
+}
+
+.form-check-label {
+    color: #ddd;
+    font-size: 14px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.form-check-label:hover {
+    color: #ffffff;
+}
+
+/* ===== LINKS ===== */
+.forgot-password a {
+    color: #ddd;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.forgot-password a:hover {
+    color: #ff4d4d;
+    text-decoration: underline;
+}
+
+.register-text {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #ddd;
+}
+
+.register-text a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.register-text a:hover {
+    color: #ff4d4d;
+    text-decoration: underline;
+}
+
+/* ===== LOGO ===== */
+.logo2 {
+    width: 80px;
+    margin-bottom: 15px;
+    filter: drop-shadow(0 0 6px rgba(0,0,0,0.4));
+}
+
+.logo-top {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 100px;
+    z-index: 2;
+}
+
+/* ===== VALIDATION ===== */
+.form-control.is-valid,
+.was-validated .form-control:invalid {
+    background-image: none !important;
+    padding-right: 12px;
+}
+
+.was-validated .form-control:valid {
+    border-color: #4CAF50;
+    background-image: none;
+}
+
+.invalid-feedback {
+    color: #ff9999;
+    font-size: 13px;
+    text-align: left;
+    margin-top: 6px;
+}
+
+/* ===== ALERT ===== */
+.alert {
+    text-align: left;
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+/* ===== SPINNER ===== */
+.spinner-border {
+    margin-right: 8px;
+}
+
+.was-validated .form-check-input:valid,
+.was-validated .form-check-input:invalid {
+    background-color: #D9D9D9;
+    border-color: #D9D9D9;
+}
+
+.form-control.is-valid,
+.form-control.is-invalid,
+.was-validated .form-control:valid,
+.was-validated .form-control:invalid {
+    background-image: none !important;
+    padding-right: 12px;
+}

@@ -1,0 +1,235 @@
+/* HERO BACKGROUND */
+.hero {
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  margin-top: 0;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+
+  background: url("../img/background.png") center/cover no-repeat;
+
+  z-index: 0;
+
+  animation: slowZoom 20s ease-in-out infinite alternate;
+}
+
+@keyframes slowZoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.12);
+  }
+}
+
+/* Global Font */
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(rgba(0, 0, 0, 0.15), rgba(255, 0, 0, 0.35));
+
+  z-index: 1;
+}
+
+body,
+.navbar,
+.btn,
+input,
+.card,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+span {
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: black;
+}
+
+/* TEXT */
+.hero-content {
+  position: relative;
+  color: white;
+  z-index: 3;
+}
+
+.hero-content h1 {
+  font-size: 4rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.hero-title {
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-shadow:
+    0 6px 20px rgba(0,0,0,0.45),
+    0 2px 6px rgba(0,0,0,0.3);
+}
+
+/* NAVBAR */
+.custom-navbar {
+  background: rgba(0, 0, 0, 0);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(12px);
+
+  transition: all 0.4s ease;
+}
+
+.custom-navbar.scrolled {
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(16px);
+}
+
+/* MENU STYLE */
+.nav-link {
+  color: white !important;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-top: 20px;
+  font-weight: 700;
+}
+
+.nav-link:hover {
+  opacity: 0.7;
+}
+
+/* PROFILE ICON */
+
+.profile-wrapper {
+  right: 0;
+}
+
+.profile-icon {
+  width: 28px;
+  filter: invert(1);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.profile-icon:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+
+/* ===== LOGO ===== */
+.logo2 {
+  width: 80px;
+  margin-bottom: 15px;
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.4));
+}
+
+.logo-top {
+  width: 95px;
+  height: auto;
+}
+
+/* ================= FADE REVEAL ================= */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.film-grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+
+  opacity: 0.07;
+
+  background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+  background-size: 300px;
+
+  animation: grainMove 8s steps(10) infinite;
+}
+
+@keyframes grainMove {
+  0% { transform: translate(0,0); }
+  10% { transform: translate(-5%,-10%); }
+  20% { transform: translate(-15%,5%); }
+  30% { transform: translate(7%,-25%); }
+  40% { transform: translate(-5%,25%); }
+  50% { transform: translate(-15%,10%); }
+  60% { transform: translate(15%,0%); }
+  70% { transform: translate(0%,15%); }
+  80% { transform: translate(3%,35%); }
+  90% { transform: translate(-10%,10%); }
+  100% { transform: translate(0,0); }
+}
+
+.username-text {
+  color: white;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* USER AREA */
+.user-profile {
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#userArea {
+  margin-left: auto;
+  padding-right: 40px;
+}
+
+/* dropdown glass */
+.dropdown-menu {
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(10px);
+  border: none;
+}
+
+.dropdown-item {
+  color: white;
+}
+
+.dropdown-item:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.navbar .container {
+  position: relative;
+}
+
+/* ===== PERFECT CENTER NAV ===== */
+.nav-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.nav-center .navbar-nav {
+  flex-direction: row;
+}
